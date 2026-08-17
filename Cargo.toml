@@ -1,0 +1,10 @@
+[package]
+name = "meccha-eos-fix"
+version = "1.0.0"
+edition = "2021"
+description = "Applies the EOS anonymous-auth fix for MECCHA CHAMELEON (invalid or missing authentication token)"
+
+[profile.release]
+opt-level = 3
+strip = true
+lto = true
